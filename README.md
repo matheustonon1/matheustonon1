@@ -74,16 +74,16 @@ Oi, eu sou o Matheus. Estudo Engenharia de Computação e desenvolvo aplicaçõe
 <!--INICIO:atividade-->
 ### Pull requests recentes
 
-- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/36"><strong>Travar as dependências do bot (lockfile, npm ci) e fixar as actions</strong></a><br>
-  <sub><code>devlingoo/devlingo</code> • 2026-11-15 • mesclado</sub>
-- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/35"><strong>Hábito: lembretes por DM (lembrete), só com opt-in</strong></a><br>
-  <sub><code>devlingoo/devlingo</code> • 2026-11-15 • mesclado</sub>
-- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/34"><strong>Hábito: liga semanal por servidor (liga), só com opt-in</strong></a><br>
-  <sub><code>devlingoo/devlingo</code> • 2026-11-15 • mesclado</sub>
-- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/33"><strong>Consertar o workflow do site: TypeScript 6 e regras do Dependabot</strong></a><br>
-  <sub><code>devlingoo/devlingo</code> • 2026-11-15 • mesclado</sub>
-- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/25"><strong>Hábito: congelar a sequência e desafio do dia (diario)</strong></a><br>
-  <sub><code>devlingoo/devlingo</code> • 2026-11-13 • mesclado</sub>
+- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/46"><strong>Consertar o topo do site no celular (logo, GitHub e botão de tema)</strong></a><br>
+  <sub><code>devlingoo/devlingo</code> • 2026-11-24 • mesclado</sub>
+- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/45"><strong>Mostrar as alternativas inteiras no texto e só a letra nos botões (celular)</strong></a><br>
+  <sub><code>devlingoo/devlingo</code> • 2026-11-24 • mesclado</sub>
+- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/44"><strong>Site: editor de código animado e comando digitado no topo</strong></a><br>
+  <sub><code>devlingoo/devlingo</code> • 2026-11-24 • mesclado</sub>
+- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/43"><strong>Novo assunto: Kubernetes (16 desafios conferidos num cluster no Actions)</strong></a><br>
+  <sub><code>devlingoo/devlingo</code> • 2026-11-24 • mesclado</sub>
+- 🟣 <a href="https://github.com/devlingoo/devlingo/pull/42"><strong>Corrigir o endereço do site (.app) e conferir o site no ar com um comando</strong></a><br>
+  <sub><code>devlingoo/devlingo</code> • 2026-11-24 • mesclado</sub>
 
 ### Repositórios atualizados
 
