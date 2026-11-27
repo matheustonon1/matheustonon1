@@ -87,7 +87,7 @@ Oi, eu sou o Matheus. Estudo Engenharia de Computação e desenvolvo aplicaçõe
 
 ### Repositórios atualizados
 
-- <a href="https://github.com/matheustonon1/comunicador-assistivo"><code>comunicador-assistivo</code></a> • 2026-11-26
+- <a href="https://github.com/matheustonon1/comunicador-assistivo"><code>comunicador-assistivo</code></a> • 2026-11-27
 - <a href="https://github.com/matheustonon1/urban-grid"><code>urban-grid</code></a> • 2026-11-10<br>
   <sub>Plataforma de reclamações urbanas com resposta pública de órgãos e moderação assistida por IA.</sub>
 - <a href="https://github.com/matheustonon1/project_game"><code>project_game</code></a> • 2026-11-04<br>
